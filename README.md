@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2315-count-asterisks](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/2315-count-asterisks) |
 | [2418-sort-the-people](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/2418-sort-the-people) |
+| [2785-sort-vowels-in-a-string](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/2785-sort-vowels-in-a-string) |
 | [2810-faulty-keyboard](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/2810-faulty-keyboard) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [2942-find-words-containing-character](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/2942-find-words-containing-character) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1051-height-checker](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/1051-height-checker) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2418-sort-the-people](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/2418-sort-the-people) |
+| [2785-sort-vowels-in-a-string](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/2785-sort-vowels-in-a-string) |
 ## Counting
 |  |
 | ------- |
