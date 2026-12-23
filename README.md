@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3794-reverse-string-prefix](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/3894-traffic-signal-color) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Database
 |  |
 | ------- |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3894-traffic-signal-color](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/3895-count-digit-appearances) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Saransh-patil/leetcode_solved_questions/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Array
 |  |
 | ------- |
